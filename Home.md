@@ -9,7 +9,7 @@ Please view the side bar for different resources to continue growing your techni
 | SQL  | SQL  |   | Python for Scripting  | 
 |   | PowerBI  |   |   | 
 
-General Candidate Resource Recommendations
+General Candidate Resource Recommendations<br />
 [General Learning Roadmaps](https://roadmap.sh/)<br />
 [JavaScript 30 Challenge](https://javascript30.com/)<br />
 [Data Analysis Project Ideas](https://www.datacamp.com/blog/data-analytics-projects-all-levels)<br />
