@@ -10,12 +10,12 @@ Please view the side bar for different resources to continue growing your techni
 |   | PowerBI  |   |   | 
 
 General Candidate Resource Recommendations
-[General Learning Roadmaps](https://roadmap.sh/)
-[JavaScript 30 Challenge](https://javascript30.com/)
-[Data Analysis Project Ideas](https://www.datacamp.com/blog/data-analytics-projects-all-levels)
-[Projects to Practice Your Coding Skills](https://www.freecodecamp.org/news/more-project-ideas-to-improve-your-coding-skills-99f48d09bb4b/)
-[Coding Exercises](https://docs.codewars.com/)
-[Learn to Code in Python or JavaScript by Making Games](https://codecombat.com/)
+[General Learning Roadmaps](https://roadmap.sh/)<br />
+[JavaScript 30 Challenge](https://javascript30.com/)<br />
+[Data Analysis Project Ideas](https://www.datacamp.com/blog/data-analytics-projects-all-levels)<br />
+[Projects to Practice Your Coding Skills](https://www.freecodecamp.org/news/more-project-ideas-to-improve-your-coding-skills-99f48d09bb4b/)<br />
+[Coding Exercises](https://docs.codewars.com/)<br />
+[Learn to Code in Python or JavaScript by Making Games](https://codecombat.com/)<br />
 [More Games to Help Develop Coding Skills](https://skillcrush.com/blog/free-coding-games/)
 
 
