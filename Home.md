@@ -20,6 +20,9 @@ General Candidate Resource Recommendations<br />
 [Learn to Code in Python or JavaScript by Making Games](https://codecombat.com/)<br />
 [More Games to Help Develop Coding Skills](https://skillcrush.com/blog/free-coding-games/)
 
+![LaunchCode_darkblue](https://github.com/user-attachments/assets/840b6768-70f9-4a62-ab09-c077acd7f980)
+
+
 
 
 
